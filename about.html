@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Network - About</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Cricket Network</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="matches.html" class="nav-link">Matches</a>
+                <a href="players.html" class="nav-link">Players</a>
+                <a href="teams.html" class="nav-link">Teams</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="events.html" class="nav-link">Events</a>
+                 <a href="add_event.php" class="nav-link active">Add Events</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="register.html" class="nav-link">Register</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+            <div class="nav-actions">
+                <div class="theme-toggle">
+                    <button id="theme-btn" aria-label="Toggle theme">🌙</button>
+                </div>
+                <div class="user-profile" id="user-profile" style="display: none;">
+                    <span id="user-initial"></span>
+                </div>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <h1 class="text-balance">About Cricket Network</h1>
+                    <p class="text-pretty">Discover our passion for cricket and commitment to bringing fans closer to the game they love</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-content">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="text-balance">Our Story</h2>
+                        <p class="text-pretty">Cricket Network was founded with a passion for bringing cricket fans closer to the game they love. We provide comprehensive coverage of matches, player statistics, and the latest cricket news from around the world.</p>
+                        
+                        <p class="text-pretty">Since our inception, we have grown to become one of the most trusted sources for cricket information, serving millions of fans across the globe with accurate, timely, and engaging content.</p>
+                        
+                        <h3>Our Mission</h3>
+                        <p class="text-pretty">To be the premier destination for cricket enthusiasts, offering real-time updates, in-depth analysis, and a community platform for fans to connect and share their passion for cricket.</p>
+                        
+                        <h3>What We Offer</h3>
+                        <ul style="color: var(--text-secondary); line-height: 1.7; margin-left: 1.5rem;">
+                            <li>Live match coverage and ball-by-ball commentary</li>
+                            <li>Comprehensive player and team statistics</li>
+                            <li>Latest cricket news and expert analysis</li>
+                            <li>Interactive community features</li>
+                            <li>Tournament schedules and results</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/player.jpg" alt="Cricket Player in Action" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 4rem 0; background: var(--background-color);">
+            <div class="container">
+                <h2 style="text-align: center; font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 3rem; color: var(--primary-color); font-family: var(--font-secondary);">Our Values</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h3>Accuracy</h3>
+                        <p>We provide reliable and accurate cricket information you can trust</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Community</h3>
+                        <p>Building a global community of cricket enthusiasts and fans</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Innovation</h3>
+                        <p>Constantly improving our platform with the latest technology</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cricket Network. All rights reserved. | Bringing cricket fans together worldwide</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

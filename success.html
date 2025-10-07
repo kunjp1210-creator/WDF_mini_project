@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Successful - Cricket Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Cricket Network</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="matches.html" class="nav-link">Matches</a>
+                <a href="players.html" class="nav-link">Players</a>
+                <a href="teams.html" class="nav-link">Teams</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="events.html" class="nav-link">Events</a>
+                 <a href="add_event.php" class="nav-link active">Add Events</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="register.html" class="nav-link">Register</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+            <div class="nav-actions">
+                <div class="theme-toggle">
+                    <button id="theme-btn" aria-label="Toggle theme">🌙</button>
+                </div>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="success-content">
+            <div class="container">
+                <div class="success-container">
+                    <div class="success-wrapper">
+                        <div class="success-icon">
+                            <div class="checkmark-circle">
+                                <div class="checkmark">✓</div>
+                            </div>
+                        </div>
+                        
+                        <div class="success-message">
+                            <h1>Registration Completed Successfully!</h1>
+                            <p class="welcome-message" id="welcome-message">
+                                Welcome to Cricket Network! Your account has been created successfully.
+                            </p>
+                            <p class="success-details">
+                                You can now access all our exclusive cricket content, match updates, and join our vibrant community of cricket enthusiasts.
+                            </p>
+                        </div>
+                        
+                        <div class="success-actions">
+                            <a href="login.html" class="btn-primary">Sign In Now</a>
+                            <a href="index.html" class="btn-secondary">Go to Homepage</a>
+                        </div>
+                        
+                        <div class="next-steps">
+                            <h3>What's Next?</h3>
+                            <ul>
+                                <li>✓ Sign in to your new account</li>
+                                <li>✓ Explore live match updates</li>
+                                <li>✓ Follow your favorite teams and players</li>
+                                <li>✓ Join discussions in our community</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cricket Network. All rights reserved. | Bringing cricket fans together worldwide</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Extract name from URL parameters and personalize message
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const userName = urlParams.get('name');
+            
+            if (userName) {
+                const welcomeMessage = document.getElementById('welcome-message');
+                welcomeMessage.textContent = `Welcome to Cricket Network, ${decodeURIComponent(userName)}! Your account has been created successfully.`;
+            }
+            
+            // Auto-redirect to login after 10 seconds
+            let countdown = 10;
+            const countdownElement = document.createElement('p');
+            countdownElement.className = 'auto-redirect';
+            countdownElement.innerHTML = `Automatically redirecting to login in <span id="countdown">${countdown}</span> seconds...`;
+            
+            const actionsDiv = document.querySelector('.success-actions');
+            actionsDiv.appendChild(countdownElement);
+            
+            const countdownInterval = setInterval(() => {
+                countdown--;
+                const countdownSpan = document.getElementById('countdown');
+                if (countdownSpan) {
+                    countdownSpan.textContent = countdown;
+                }
+                
+                if (countdown <= 0) {
+                    clearInterval(countdownInterval);
+                    window.location.href = 'login.html';
+                }
+            }, 1000);
+            
+            // Console debug message
+            console.log('[v0] Registration success page loaded');
+            console.log('[v0] User name:', userName || 'Not provided');
+            console.log('[v0] Auto-redirect countdown started');
+        });
+    </script>
+</body>
+</html>

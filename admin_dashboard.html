@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Admin Dashboard — User Management</title>
+    <link rel='stylesheet' href='admin_dashboard_style.css'>
+</head>
+
+<body>
+    <div class='container'>
+        <h1>Admin Dashboard — User Management</h1><button onclick='openModal()'>Add User</button>
+        <table id='userTable'>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <div class='modal' id='userModal'>
+        <div class='modal-content'>
+            <h3 id='modalTitle'>Add User</h3><input type='hidden' id='userId'><label>Name:</label><br><input type='text'
+                id='name'><br><label>Email:</label><br><input type='email' id='email'><br><label>Role:</label><br><input
+                type='text' id='role'><br><label>Password:</label><br><input type='password'
+                id='password'><br><br><button onclick='saveUser()'>Save</button><button
+                onclick='closeModal()'>Cancel</button>
+        </div>
+    </div>
+    <script>async function loadUsers() { const r = await fetch('users.json'); const u = await r.json(); const t = document.querySelector('#userTable tbody'); t.innerHTML = ''; u.forEach(x => { t.innerHTML += `<tr><td>${x.id}</td><td>${x.name}</td><td>${x.email}</td><td>${x.role}</td><td><button onclick='editUser(${x.id})'>Edit</button> <button onclick='deleteUser(${x.id})' style='background:red;'>Delete</button></td></tr>` }); } function openModal() { document.getElementById('userId').value = ''; document.getElementById('name').value = ''; document.getElementById('email').value = ''; document.getElementById('role').value = ''; document.getElementById('password').value = ''; document.getElementById('modalTitle').innerText = 'Add User'; document.getElementById('userModal').style.display = 'flex'; } function closeModal() { document.getElementById('userModal').style.display = 'none'; } async function saveUser() { const id = document.getElementById('userId').value; const name = document.getElementById('name').value; const email = document.getElementById('email').value; const role = document.getElementById('role').value; const password = document.getElementById('password').value; await fetch('manage_users.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: id ? 'edit' : 'add', id, name, email, role, password }) }); closeModal(); loadUsers(); } async function editUser(id) { const r = await fetch('users.json'); const u = await r.json(); const x = u.find(a => a.id == id); if (!x) return; document.getElementById('userId').value = x.id; document.getElementById('name').value = x.name; document.getElementById('email').value = x.email; document.getElementById('role').value = x.role; document.getElementById('password').value = x.password; document.getElementById('modalTitle').innerText = 'Edit User'; document.getElementById('userModal').style.display = 'flex'; } async function deleteUser(id) { if (!confirm('Delete this user?')) return; await fetch('manage_users.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'delete', id }) }); loadUsers(); } loadUsers();</script>
+</body>
+
+</html>

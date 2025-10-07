@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Network - Matches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Cricket Network</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="matches.html" class="nav-link active">Matches</a>
+                <a href="players.html" class="nav-link">Players</a>
+                <a href="teams.html" class="nav-link">Teams</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="events.html" class="nav-link">Events</a>
+                 <a href="add_event.php" class="nav-link active">Add Events</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="register.html" class="nav-link">Register</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+            <div class="theme-toggle">
+                <button id="theme-btn">🌙</button>
+            </div>
+            <div class="user-profile" id="user-profile" style="display: none;">
+                <span id="user-initial"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Cricket Matches</h1>
+                <p>Live scores and upcoming fixtures</p>
+            </div>
+        </section>
+
+        <section class="matches-content">
+            <div class="container">
+                <div class="match-tabs">
+                    <button class="tab-btn active" data-tab="live">Live</button>
+                    <button class="tab-btn" data-tab="upcoming">Upcoming</button>
+                    <button class="tab-btn" data-tab="recent">Recent</button>
+                </div>
+
+                <div class="match-list">
+                    <div class="match-card">
+                        <div class="match-teams">
+                            <div class="team">
+                                <h3>India</h3>
+                                <span class="score">245/6</span>
+                            </div>
+                            <div class="vs">vs</div>
+                            <div class="team">
+                                <h3>Australia</h3>
+                                <span class="score">198/8</span>
+                            </div>
+                        </div>
+                        <div class="match-info">
+                            <p>T20 World Cup Final</p>
+                            <p>Live - 18.2 overs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cricket Network. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

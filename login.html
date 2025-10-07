@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Cricket Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Cricket Network</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="matches.html" class="nav-link">Matches</a>
+                <a href="players.html" class="nav-link">Players</a>
+                <a href="teams.html" class="nav-link">Teams</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="events.html" class="nav-link">Events</a>
+                 <a href="add_event.php" class="nav-link active">Add Events</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="register.html" class="nav-link">Register</a>
+                <a href="login.html" class="nav-link active" aria-current="page">Login</a>
+            </div>
+            <div class="nav-actions">
+                <div class="theme-toggle">
+                    <button id="theme-btn" aria-label="Toggle theme">🌙</button>
+                </div>
+                <div class="user-profile" id="user-profile" style="display: none;">
+                    <span id="user-initial"></span>
+                </div>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="login-main">
+        <div class="login-container">
+            <div class="login-header">
+                <h1>Welcome Back</h1>
+                <p>Sign in to your Cricket Network account</p>
+            </div>
+
+            <form class="login-form" id="login-form" method="POST" action="login.php" novalidate>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        required 
+                        autocomplete="email"
+                        aria-describedby="email-error"
+                    >
+                    <div class="error-message" id="email-error" role="alert"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="password-input-container">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            required 
+                            autocomplete="current-password"
+                            aria-describedby="password-error"
+                        >
+                        <button type="button" class="password-toggle" id="password-toggle" aria-label="Toggle password visibility">
+                            <span class="show-icon">👁️</span>
+                            <span class="hide-icon">🙈</span>
+                        </button>
+                    </div>
+                    <div class="error-message" id="password-error" role="alert"></div>
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="remember-me" name="remember">
+                        <span class="checkmark"></span>
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="login-btn" id="login-btn">
+                    <span class="btn-text">Sign In</span>
+                    <span class="btn-loading" style="display: none;">
+                        <span class="spinner"></span>
+                        Signing In...
+                    </span>
+                </button>
+
+                <div class="form-footer">
+                    <p>Don't have an account? <a href="register.html">Sign up here</a></p>
+                </div>
+            </form>
+
+            <div class="demo-credentials">
+                <h3>Demo Credentials</h3>
+                <p><strong>Email:</strong> demo@cricketnetwork.com</p>
+                <p><strong>Password:</strong> Demo123!</p>
+                <button type="button" class="demo-fill-btn" id="demo-fill">Use Demo Credentials</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Cricket Network</h3>
+                <p>Your ultimate destination for cricket news, matches, and community.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="matches.html">Live Matches</a></li>
+                    <li><a href="news.html">Latest News</a></li>
+                    <li><a href="players.html">Players</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cricket Network. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('error') === '1' && typeof showError === 'function') {
+          showError("login-form", "Invalid email or password. Please try again.");
+        }
+        if (params.get('loggedout') === '1') {
+          console.log("[v0] User logged out successfully");
+        }
+      })();
+    </script>
+</body>
+</html>

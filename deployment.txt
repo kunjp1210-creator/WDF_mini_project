@@ -1,0 +1,81 @@
+Deployment Guide – Practical 8 (Cricket Network)
+
+Prerequisites
+- XAMPP installed (Apache + MySQL)
+- PHP >= 7.4 recommended
+- php_fileinfo enabled (for image MIME checks)
+
+Setup
+1) Place the project under XAMPP/htdocs/ (e.g., htdocs/cricket-network)
+2) Start Apache + MySQL from XAMPP Control Panel
+3) In phpMyAdmin, create DB: cricket_network
+4) Import scripts/sql/cricket_network.sql
+5) Import scripts/sql/011_players.sql to create the `players` table and seed sample rows.
+6) If you changed DB credentials, update config.php (DB_HOST, DB_NAME, DB_USER, DB_PASS)
+
+Practical 13 & 14 Setup
+
+1) Database Migration
+- In phpMyAdmin (cricket_network DB), run scripts/sql/014_users_roles_status.sql
+
+2) Registration & CAPTCHA
+- Open /register.html; a math CAPTCHA is loaded from /captcha.php
+- On submit, submit.php verifies CAPTCHA server-side and creates a user in the DB
+- The first-ever user becomes role=admin (bootstrap)
+
+3) Login & Security
+- /login.php authenticates from DB using password_verify()
+- Failed attempts are logged to /security_log.txt (ensure file is writable by Apache)
+- Only active users can log in
+
+4) Admin Dashboard (RBAC)
+- /admin.php is restricted to admin role
+- Update role/status or delete users via /admin_actions.php (with CSRF token)
+- Safeguards: cannot delete self; cannot demote/delete the last remaining admin
+
+Testing
+- Open /db_test.php to verify the DB connection
+- Use /add_event.php to insert a test event with an image
+- Check /view_events.php for the listing and pagination
+- Open /dashboard.php to confirm the latest 5 events are visible
+- Open /contact.html and submit the form to verify data is written to /data.txt
+- Open /login.html and attempt to log in to verify session-based authentication
+- Log out via /logout.php to ensure session is destroyed and dashboard access is blocked
+- Open /ajax-demo.html
+   - Click “Load Players via AJAX” to fetch data from /ajax_players.php
+   - Enter Player ID and New Score, click “Update Score” to POST to /ajax_update.php
+4) Confirm the table refreshes after a successful update and errors are shown for invalid input.
+
+Debugging Checklist
+- If connection fails: verify credentials in config.php, ensure services running, and DB exists
+- If upload fails: ensure /images/ is writable by Apache
+- If listing empty: confirm rows exist in events table
+- If contact form fails: ensure /data.txt is writable by Apache, validate fields using contact.js
+- If login fails: check credentials, ensure session_start() is called at the top of PHP pages
+- If dashboard access is blocked: ensure session is active, validate session_start() usage
+- If logout fails: confirm session is destroyed, verify redirection to login.html
+- If fetching fails: check /config.php DB credentials and that table `players` exists.
+- If update fails: ensure valid ID/score, check row exists; see PHP error logs.
+- CORS should not be an issue when running under the same origin (Apache).
+- Console success: "YES – All functions ready"
+
+Notes
+- Use dashboard.php (server-side) instead of a static dashboard.html for dynamic data.
+- Keep style.css consistent with the green/blue/white cricket theme.
+- Ensure Apache/PHP has write permissions for /data.txt to allow form submissions to be logged.
+- Ensure Apache/PHP has write permissions for /images/ to allow image uploads.
+- Implement session_start() at the top of PHP pages that require session management.
+- Validate user credentials in login.php and manage session accordingly.
+- Destroy session in logout.php and redirect to login.html.
+
+Verifications
+- Console logs:
+  - “YES – Practical 1 to 12 verified and working”
+  - “YES – All 14 practicals implemented, secured, debugged, and working properly”
+- Test DB creds in config.php if connection issues occur
+- Ensure /security_log.txt and /error_log.txt are writable if audit/logging fails
+
+Precautions
+- Keep color scheme consistent (green/blue/white)
+- Use strong passwords; all stored hashed
+- Test with sample data; confirm admin-only access for admin.php

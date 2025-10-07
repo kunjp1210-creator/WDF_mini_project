@@ -1,0 +1,3 @@
+# Cricket Network Registration Data
+# Format: ID|FullName|Email|PasswordHash|FavoriteTeam|DateOfBirth|Newsletter|RegistrationDate|IPAddress|UserAgent
+# This file will be automatically populated when users register through the PHP backend

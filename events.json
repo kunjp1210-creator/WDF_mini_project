@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "teams": "India vs Australia",
+    "venue": "Melbourne Cricket Ground, Melbourne",
+    "date": "2025-01-15",
+    "time": "10:30 AM"
+  },
+  {
+    "id": 2,
+    "teams": "England vs New Zealand",
+    "venue": "Lord's Cricket Ground, London",
+    "date": "2025-01-18",
+    "time": "2:00 PM"
+  },
+  {
+    "id": 3,
+    "teams": "Pakistan vs South Africa",
+    "venue": "National Stadium, Karachi",
+    "date": "2025-01-22",
+    "time": "3:30 PM"
+  },
+  {
+    "id": 4,
+    "teams": "West Indies vs Sri Lanka",
+    "venue": "Kensington Oval, Barbados",
+    "date": "2025-01-25",
+    "time": "1:00 PM"
+  },
+  {
+    "id": 5,
+    "teams": "Bangladesh vs Afghanistan",
+    "venue": "Sher-e-Bangla Stadium, Dhaka",
+    "date": "2025-01-28",
+    "time": "9:00 AM"
+  },
+  {
+    "id": 6,
+    "teams": "India vs England",
+    "venue": "Eden Gardens, Kolkata",
+    "date": "2025-02-01",
+    "time": "2:30 PM"
+  },
+  {
+    "id": 7,
+    "teams": "Australia vs South Africa",
+    "venue": "Sydney Cricket Ground, Sydney",
+    "date": "2025-02-05",
+    "time": "11:00 AM"
+  },
+  {
+    "id": 8,
+    "teams": "New Zealand vs Pakistan",
+    "venue": "Eden Park, Auckland",
+    "date": "2025-02-08",
+    "time": "4:00 PM"
+  },
+  {
+    "id": 9,
+    "teams": "Sri Lanka vs Bangladesh",
+    "venue": "R. Premadasa Stadium, Colombo",
+    "date": "2025-02-12",
+    "time": "2:00 PM"
+  },
+  {
+    "id": 10,
+    "teams": "West Indies vs Afghanistan",
+    "venue": "Queen's Park Oval, Trinidad",
+    "date": "2025-02-15",
+    "time": "10:00 AM"
+  },
+  {
+    "id": 11,
+    "teams": "India vs Pakistan",
+    "venue": "Wankhede Stadium, Mumbai",
+    "date": "2025-02-18",
+    "time": "7:30 PM"
+  },
+  {
+    "id": 12,
+    "teams": "England vs Australia",
+    "venue": "The Oval, London",
+    "date": "2025-02-22",
+    "time": "11:30 AM"
+  }
+]

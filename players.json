@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "role": "Batsman",
+    "team": "India",
+    "image": "images/player1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Steve Smith",
+    "role": "Batsman",
+    "team": "Australia",
+    "image": "images/player2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Jasprit Bumrah",
+    "role": "Bowler",
+    "team": "India",
+    "image": "images/player3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Joe Root",
+    "role": "Batsman",
+    "team": "England",
+    "image": "images/player4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Pat Cummins",
+    "role": "Bowler",
+    "team": "Australia",
+    "image": "images/player5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Kane Williamson",
+    "role": "Batsman",
+    "team": "New Zealand",
+    "image": "images/player6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Babar Azam",
+    "role": "Batsman",
+    "team": "Pakistan",
+    "image": "images/player7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Trent Boult",
+    "role": "Bowler",
+    "team": "New Zealand",
+    "image": "images/player8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Quinton de Kock",
+    "role": "Wicket-keeper",
+    "team": "South Africa",
+    "image": "images/player9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Rashid Khan",
+    "role": "Bowler",
+    "team": "Afghanistan",
+    "image": "images/player10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Ben Stokes",
+    "role": "All-rounder",
+    "team": "England",
+    "image": "images/player11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Shakib Al Hasan",
+    "role": "All-rounder",
+    "team": "Bangladesh",
+    "image": "images/player12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "David Warner",
+    "role": "Batsman",
+    "team": "Australia",
+    "image": "images/player13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Kagiso Rabada",
+    "role": "Bowler",
+    "team": "South Africa",
+    "image": "images/player14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Angelo Mathews",
+    "role": "All-rounder",
+    "team": "Sri Lanka",
+    "image": "images/player15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Jason Holder",
+    "role": "All-rounder",
+    "team": "West Indies",
+    "image": "images/player16.jpg"
+  }
+]

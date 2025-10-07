@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Network - Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="events.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Cricket Network</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="matches.html" class="nav-link">Matches</a>
+                <a href="players.html" class="nav-link">Players</a>
+                <a href="teams.html" class="nav-link">Teams</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="events.html" class="nav-link active">Events</a>
+                <a href="add_event.php" class="nav-link active">Add Events</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="register.html" class="nav-link">Register</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+            <div class="theme-toggle">
+                <button id="theme-btn">🌙</button>
+            </div>
+            <div class="user-profile" id="user-profile" style="display: none;">
+                <span id="user-initial"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <h1>Cricket Events & Players</h1>
+                    <p>Discover upcoming matches and explore our talented cricket players</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loading indicator -->
+        <div id="loading-indicator" class="loading-indicator">
+            <div class="spinner"></div>
+            <p>Loading cricket data...</p>
+        </div>
+
+        <!-- Events Section -->
+        <section class="events-section">
+            <div class="container">
+                <h2 class="section-title">Upcoming Matches</h2>
+                <div id="events-container" class="events-grid">
+                    <!-- Events will be dynamically loaded here -->
+                </div>
+                <div class="load-more-container">
+                    <button id="load-more-events" class="btn-load-more" style="display: none;">
+                        Load More Matches
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Players Section -->
+        <section class="players-section">
+            <div class="container">
+                <h2 class="section-title">Featured Players</h2>
+                <div id="players-container" class="players-grid">
+                    <!-- Players will be dynamically loaded here -->
+                </div>
+                <div class="load-more-container">
+                    <button id="load-more-players" class="btn-load-more" style="display: none;">
+                        Load More Players
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Error message container -->
+        <div id="error-message" class="error-message" style="display: none;">
+            <div class="container">
+                <h3>Oops! Something went wrong</h3>
+                <p>Unable to load cricket data. Please check your connection and try again.</p>
+                <button id="retry-btn" class="btn-retry">Retry</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cricket Network. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="events.js"></script>
+</body>
+</html>

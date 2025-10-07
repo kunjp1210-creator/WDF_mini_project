@@ -1,0 +1,129 @@
+/* Practical 9: Contact page styling in cricket theme */
+:root {
+  --cn-green: #138a36;
+  --cn-blue: #0b5fa5;
+  --cn-white: #ffffff;
+  --cn-surface: #f5f7f9;
+  --cn-text: #0b1320;
+  --cn-muted: #5b6574;
+  --cn-border: #e1e6ec;
+  --cn-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-main {
+  min-height: 100vh;
+  background: url("images/contact_bg.jpg") center / cover no-repeat fixed, var(--cn-surface);
+  padding: 4rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 720px;
+  background: var(--cn-white);
+  border: 1px solid var(--cn-border);
+  border-radius: 14px;
+  box-shadow: var(--cn-shadow);
+  padding: 2rem;
+  -webkit-backdrop-filter: saturate(110%) blur(2px);
+  backdrop-filter: saturate(110%) blur(2px);
+}
+
+.contact-card h1 {
+  margin: 0 0 0.25rem;
+  color: var(--cn-text);
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: var(--cn-muted);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.form-field label {
+  font-weight: 600;
+  color: var(--cn-text);
+}
+
+.form-field input,
+.form-field textarea {
+  border: 1px solid var(--cn-border);
+  border-radius: 10px;
+  padding: 0.75rem 0.875rem;
+  font: inherit;
+  color: var(--cn-text);
+  background: #fff;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: var(--cn-blue);
+  box-shadow: 0 0 0 3px rgba(11, 95, 165, 0.15);
+}
+
+.error {
+  min-height: 1.25rem;
+  color: #b42318;
+  font-size: 0.9rem;
+}
+
+.btn.primary {
+  background: var(--cn-green);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.primary:hover {
+  background: #0f6f2b;
+}
+
+.result {
+  margin-top: 1rem;
+  color: var(--cn-text);
+}
+
+/* Basic navbar compatibility tweaks if needed */
+.navbar .nav-link.active {
+  color: var(--cn-blue);
+  font-weight: 700;
+}
+
+#name{
+  border-radius: 20px;
+  padding-right: 150px;
+  padding: 5px;
+  margin-top: 20px;
+}
+
+#email{
+  border-radius: 20px;
+  padding-right: 150px;
+  padding: 5px;
+  margin-top: 20px;
+}
+#message{
+  border-radius: 20px;
+  padding-right: 150px;
+  padding: 5px;
+  margin-top: 20px;
+}
+.btn-primary{
+  border-radius: 20px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  background-color: var(--cn-green)
+}

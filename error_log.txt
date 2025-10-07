@@ -1,0 +1,7 @@
+# Cricket Network Error Log
+# This file will automatically log errors and debugging information from the PHP backend
+# Format: [YYYY-MM-DD HH:MM:SS] Error message
+[2025-09-29 18:52:58] Exception during registration: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'team' in 'field list'
+[2025-09-29 18:53:54] Exception during registration: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'team' in 'field list'
+[2025-09-29 20:02:29] Successful registration (DB) for email: user@example.com
+[2025-09-29 20:02:29] Bootstrap: first user promoted to admin

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Network - FAQ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="faq.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Cricket Network</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="matches.html" class="nav-link">Matches</a>
+                <a href="players.html" class="nav-link">Players</a>
+                <a href="teams.html" class="nav-link">Teams</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="events.html" class="nav-link">Events</a>
+                 <a href="add_event.php" class="nav-link active">Add Events</a>
+                <a href="faq.html" class="nav-link active">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="register.html" class="nav-link">Register</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+            <div class="nav-actions">
+                <div class="theme-toggle">
+                    <button id="theme-btn" aria-label="Toggle theme">🌙</button>
+                </div>
+                <div class="user-profile" id="user-profile" style="display: none;">
+                    <span id="user-initial"></span>
+                </div>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <h1 class="text-balance">Frequently Asked Questions</h1>
+                    <p class="text-pretty">Find answers to common questions about Cricket Network and cricket in general</p>
+                </div>
+            </div>
+        </section>
+
+         Cricket Highlights Slider 
+        <section class="highlights-slider-section">
+            <div class="container">
+                <h2>Cricket Highlights</h2>
+                <div class="slider-container">
+                    <div class="slider" id="highlights-slider">
+                        <div class="slide active">
+                            <img src="images/match1.jpg" alt="Cricket Match Highlight 1">
+                            <div class="slide-content">
+                                <h3>World Cup Final 2024</h3>
+                                <p>India's spectacular victory in the T20 World Cup final</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="images/match2.jpg" alt="Cricket Match Highlight 2">
+                            <div class="slide-content">
+                                <h3>IPL Championship</h3>
+                                <p>The most thrilling IPL season finale ever witnessed</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="images/match3.jpg" alt="Cricket Match Highlight 3">
+                            <div class="slide-content">
+                                <h3>Test Series Victory</h3>
+                                <p>Historic test series win in challenging conditions</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn" id="prev-btn" aria-label="Previous slide">‹</button>
+                    <button class="slider-btn next-btn" id="next-btn" aria-label="Next slide">›</button>
+                    <div class="slider-dots" id="slider-dots">
+                        <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                        <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+                        <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         FAQ Section 
+        <section class="faq-content">
+            <div class="container">
+                <div class="faq-grid">
+                    <div class="faq-sidebar">
+                        <h3>Categories</h3>
+                        <div class="faq-categories">
+                            <button class="category-btn active" data-category="general">General</button>
+                            <button class="category-btn" data-category="account">Account</button>
+                            <button class="category-btn" data-category="matches">Matches</button>
+                            <button class="category-btn" data-category="technical">Technical</button>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-main">
+                        <div class="faq-search">
+                            <input type="text" id="faq-search" placeholder="Search FAQs..." aria-label="Search FAQs">
+                            <button class="search-btn" aria-label="Search">🔍</button>
+                        </div>
+
+                        <div class="faq-list" id="faq-list">
+                             General FAQs 
+                            <div class="faq-item" data-category="general">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>What is Cricket Network?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Cricket Network is your ultimate destination for cricket news, live match updates, player statistics, and community discussions. We provide comprehensive coverage of international and domestic cricket tournaments, real-time scores, and in-depth analysis from cricket experts around the world.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="general">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Is Cricket Network free to use?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Yes! Cricket Network is completely free to use. You can access live scores, news, player statistics, and most features without any subscription. We also offer premium features for registered users, including personalized notifications and exclusive content.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="general">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Which cricket formats do you cover?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>We cover all major cricket formats including Test matches, One Day Internationals (ODIs), Twenty20 (T20) matches, domestic leagues like IPL, Big Bash League, County Championship, and various international tournaments including World Cups and bilateral series.</p>
+                                </div>
+                            </div>
+
+                             Account FAQs 
+                            <div class="faq-item" data-category="account">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>How do I create an account?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Creating an account is simple! Click on the "Register" button in the top navigation, fill out the registration form with your details, choose your favorite team, and verify your email address. Once registered, you'll have access to personalized features and can participate in our community discussions.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="account">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Can I change my favorite team after registration?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Yes, you can update your favorite team and other profile information anytime by logging into your account and visiting the profile settings page. We understand that team loyalties can evolve, especially during exciting tournaments!</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="account">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>What if I forget my password?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>If you forget your password, click on the "Forgot Password" link on the login page. Enter your email address, and we'll send you instructions to reset your password. Make sure to check your spam folder if you don't see the email in your inbox.</p>
+                                </div>
+                            </div>
+
+                             Matches FAQs 
+                            <div class="faq-item" data-category="matches">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>How often are live scores updated?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Our live scores are updated in real-time, typically within 10-15 seconds of each ball being bowled. We use advanced data feeds and have partnerships with official cricket boards to ensure you get the most accurate and timely updates during live matches.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="matches">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Do you provide ball-by-ball commentary?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Yes! We provide detailed ball-by-ball commentary for all major international matches and popular domestic league games. Our expert commentators provide insights, analysis, and context for every delivery, making you feel like you're right there at the stadium.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="matches">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Can I get notifications for my favorite team's matches?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Once you register and select your favorite team, you can enable push notifications to receive alerts for match start times, key moments like wickets and boundaries, and final results. You can customize these notifications in your account settings.</p>
+                                </div>
+                            </div>
+
+                             Technical FAQs 
+                            <div class="faq-item" data-category="technical">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Which browsers are supported?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Cricket Network works on all modern browsers including Chrome, Firefox, Safari, and Edge. We recommend using the latest version of your preferred browser for the best experience. Our website is also fully responsive and works great on mobile devices and tablets.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="technical">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Is there a mobile app available?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Currently, we offer a fully responsive web experience that works perfectly on mobile devices. We're working on dedicated mobile apps for iOS and Android, which will be available soon. In the meantime, you can add our website to your home screen for a native app-like experience.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item" data-category="technical">
+                                <button class="faq-question" aria-expanded="false">
+                                    <span>Why are some features not working?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>If you're experiencing issues, try clearing your browser cache and cookies, or try using an incognito/private browsing window. Make sure JavaScript is enabled in your browser. If problems persist, please contact our support team through the contact page with details about your browser and the specific issue you're facing.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+     Popup Notification 
+    <div class="popup-notification" id="popup-notification">
+        <div class="popup-content">
+            <button class="popup-close" id="popup-close" aria-label="Close notification">&times;</button>
+            <div class="popup-icon">🏏</div>
+            <h3>Next Match Alert!</h3>
+            <p><strong>India vs Australia</strong></p>
+            <p>T20 World Cup Final</p>
+            <p>Today at 7:00 PM IST</p>
+            <button class="popup-btn" onclick="window.location.href='matches.html'">View Details</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cricket Network. All rights reserved. | Bringing cricket fans together worldwide</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>

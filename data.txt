@@ -1,0 +1,2 @@
+# Each new submission is appended in this format:
+# Name | Email | Message
